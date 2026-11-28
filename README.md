@@ -4,7 +4,7 @@
 
 如你所见这就是一个主题的仓库
 
-1%原创主题😅
+1%原创主题😅大部分移植均已获得授权
 
 反正就是FolkPatch/FinaSU的第三方主题
 
@@ -72,7 +72,7 @@
 ## 🙏 致谢
 
 感谢以下项目/人员对本项目的贡献：
-- [FolkPatch](https://github.com/matsuzaka-yuki/FolkPatch) - 提供重要功能支持
+- [FolkPatch](https://github.com/matsuzaka-yuki/FolkPatch) / [FinaSU](https://github.com/LyraVoid/FolkSU/))- 提供重要功能支持
 - [酷安@一枚72年的鹅蛋](http://www.coolapk.com/u/22581518)- 主要贡献者
 
 特别鸣谢：
